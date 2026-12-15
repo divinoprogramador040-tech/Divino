@@ -1,0 +1,125 @@
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Divino PG — criação de sites, sistemas e serviços informáticos.">
+  <title>Divino PG | Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{--bg:#080d19;--panel:#111a2b;--text:#f4f7fb;--muted:#aab6c9;--blue:#55b7ff;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+.header{width:min(1120px,92%);margin:auto;min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.logo{font:700 1.35rem 'Space Grotesk',sans-serif;color:white;text-decoration:none;letter-spacing:.04em}
+.logo span,.hero h1 span{color:var(--blue)}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--blue)}
+.hero{width:min(1120px,92%);margin:auto;min-height:610px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:60px;padding:65px 0}
+.eyebrow{color:var(--blue);font-size:.75rem;font-weight:700;letter-spacing:.2em;margin-bottom:14px}
+.hero h1{font:700 clamp(2.7rem,6vw,4.8rem)/1.08 'Space Grotesk',sans-serif;margin-bottom:18px}
+.hero h2{font-size:1.35rem;margin-bottom:14px}
+.hero-text>p:not(.eyebrow){color:var(--muted);max-width:560px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.button{display:inline-block;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:700;transition:.2s}
+.primary{background:var(--blue);color:#06111f}
+.primary:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.outline{border:1px solid var(--line);color:var(--text)}
+.photo-wrap{padding:12px;border:1px solid rgba(85,183,255,.4);border-radius:24px;background:linear-gradient(145deg,#172945,#0c1322);box-shadow:0 25px 80px rgba(0,0,0,.35)}
+.photo-wrap img{display:block;width:100%;height:440px;object-fit:cover;object-position:center 22%;border-radius:16px}
+.section{padding:95px max(4%,calc((100% - 1120px)/2));}
+.section h2,.contact h2{font:700 clamp(2rem,4vw,3rem) 'Space Grotesk',sans-serif;margin-bottom:18px}
+.section-intro{max-width:760px;color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+.skills span{border:1px solid var(--line);background:var(--panel);padding:8px 14px;border-radius:30px;color:#d9e7f8;font-size:.9rem}
+.alt{background:#0d1423}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:24px}
+.card-icon{font-size:1.8rem;color:var(--blue);margin-bottom:14px}
+.card h3{font:600 1.1rem 'Space Grotesk',sans-serif;margin-bottom:9px}
+.card p,.project p,.contact p{color:var(--muted);font-size:.95rem}
+.project{display:flex;justify-content:space-between;align-items:center;gap:25px;background:var(--panel);border:1px solid var(--line);padding:28px;border-radius:16px;margin-top:28px}
+.project h3{font:700 1.7rem 'Space Grotesk',sans-serif;margin:4px 0 8px}
+.project-tag{font-size:.7rem!important;color:var(--blue)!important;letter-spacing:.14em}
+.project-mark{font:700 2.2rem 'Space Grotesk',sans-serif;color:var(--blue);border:1px solid rgba(85,183,255,.4);border-radius:14px;padding:18px}
+.contact{text-align:center;padding:90px 5%;background:linear-gradient(135deg,#10213a,#0a1020)}
+.contact p{margin-bottom:25px}
+footer{text-align:center;padding:25px;color:#8492a8;font-size:.85rem;border-top:1px solid var(--line)}
+@media(max-width:760px){.header{padding:18px 0;align-items:flex-start;flex-direction:column}.header nav{gap:13px}.hero{grid-template-columns:1fr;gap:35px;padding:55px 0}.photo-wrap{max-width:390px;margin:auto}.photo-wrap img{height:390px}.cards{grid-template-columns:1fr}.section{padding-top:70px;padding-bottom:70px}}
+
+</style>
+<body>
+  <header class="header">
+    <a class="logo" href="#inicio">DIVINO <span>PG</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <p class="eyebrow">PORTFÓLIO PESSOAL</p>
+        <h1>Olá, sou <span>Divino PG</span></h1>
+        <h2>Tecnologia, criatividade e soluções digitais.</h2>
+        <p>Ajudo a transformar ideias em sites, sistemas e soluções informáticas.</p>
+        <div class="actions">
+          <a class="button primary" href="#servicos">Conhecer serviços</a>
+          <a class="button outline" href="https://wa.me/244932861262" target="_blank" rel="noopener">Falar comigo</a>
+        </div>
+      </div>
+      <div class="photo-wrap">
+        <img src="foto-divino.jpg" alt="Fotografia de Divino PG">
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <p class="eyebrow">QUEM SOU</p>
+      <h2>Sobre mim</h2>
+      <p class="section-intro">Sou Divino PG, interessado em tecnologia, programação e desenvolvimento de soluções digitais. Neste espaço apresento os serviços que ofereço e alguns dos meus projetos.</p>
+      <div class="skills">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>Linguagem C</span><span>Portugol</span>
+      </div>
+    </section>
+
+    <section class="section alt" id="servicos">
+      <p class="eyebrow">O QUE FAÇO</p>
+      <h2>Serviços que ofereço</h2>
+      <div class="cards">
+        <article class="card"><div class="card-icon">⌘</div><h3>Criação de sites</h3><p>Desenvolvimento de páginas e sites para apresentar negócios, ideias e projetos.</p></article>
+        <article class="card"><div class="card-icon">▤</div><h3>Desenvolvimento de sistemas</h3><p>Criação de soluções digitais e aplicações para diferentes necessidades.</p></article>
+        <article class="card"><div class="card-icon">✦</div><h3>Consultoria informática</h3><p>Orientação e apoio na escolha e utilização de soluções tecnológicas.</p></article>
+        <article class="card"><div class="card-icon">◎</div><h3>Páginas para redes sociais</h3><p>Criação e organização de páginas para presença nas redes sociais.</p></article>
+        <article class="card"><div class="card-icon">⚙</div><h3>Manutenção de computadores</h3><p>Apoio na manutenção e resolução de problemas informáticos.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="projetos">
+      <p class="eyebrow">TRABALHOS</p>
+      <h2>Meus projetos</h2>
+      <article class="project">
+        <div><p class="project-tag">PROJETO EM DESENVOLVIMENTO</p><h3>GOOD LIVE</h3>
+        <p>Plataforma de streaming que estou a desenvolver, com interface web e backend em Python/FastAPI.</p></div>
+        <span class="project-mark">GL</span>
+      </article>
+    </section>
+
+    <section class="contact" id="contacto">
+      <p class="eyebrow">VAMOS CONVERSAR</p>
+      <h2>Tem um projeto em mente?</h2>
+      <p>Entre em contacto comigo pelo WhatsApp.</p>
+      <a class="button primary" href="https://wa.me/244932861262" target="_blank" rel="noopener">WhatsApp: +244 932 861 262</a>
+    </section>
+  </main>
+
+  <footer>© 2026 Divino PG. Todos os direitos reservados.</footer>
+</body>
+</html>
